@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Urban Vision</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader">
+    <div class="loader-text">URBAN VISION</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">URBAN <span>VISION</span></a>
+
+      <nav class="nav-desktop">
+        <a href="index.html" class="active">Home</a>
+<a href="masculino.html" class="">Masculino</a>
+<a href="feminino.html" class="">Feminino</a>
+<a href="colecoes.html" class="">Coleções</a>
+<a href="promocoes.html" class="">Promoções</a>
+<a href="contato.html" class="">Contato</a>
+
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Buscar produtos...">
+          <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <button class="icon-btn cart-btn" aria-label="Carrinho">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="icon-btn" aria-label="Conta">
+          <i class="fas fa-user"></i>
+        </button>
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <nav class="nav-mobile">
+    <a href="index.html" class="active">Home</a>
+<a href="masculino.html" class="">Masculino</a>
+<a href="feminino.html" class="">Feminino</a>
+<a href="colecoes.html" class="">Coleções</a>
+<a href="promocoes.html" class="">Promoções</a>
+<a href="contato.html" class="">Contato</a>
+
+  </nav>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button class="cart-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items">
+      <div class="cart-empty">
+        <span>🛍️</span>
+        <p>Seu carrinho está vazio</p>
+        <p style="font-size: 0.85rem; margin-top: 10px;">Adicione produtos para começar</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">R$ 0,00</span>
+      </div>
+      <button class="btn-checkout">Finalizar Compra</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Nova Era do Streetwear</p>
+      <h1 class="hero-title">Vista Sua Própria Identidade</h1>
+      <p class="hero-text">Descubra peças exclusivas que traduzem atitude, conforto e estilo autêntico para o urbano de verdade.</p>
+      <a href="#produtos" class="btn btn-primary">Explorar Coleção <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section" id="produtos">
+    <div class="section-header reveal">
+      <p class="section-label">Lançamentos</p>
+      <h2 class="section-title">Produtos em Destaque</h2>
+      <p class="section-desc">As peças mais desejadas da temporada, selecionadas para elevar seu visual urbano.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="photo-1556905055-8f358a7a47b2.avif" alt="Moletom Oversized">
+          <span class="product-tag new">Novo</span>
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Moletom Oversized</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 349,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="camisa_branca.avif" alt="Camiseta Street">
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Camiseta Street</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 129,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="jaqueta.webp" alt="Jaqueta Urban">
+          <span class="product-tag">Premium</span>
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Jaqueta Urban</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 599,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="calça_cargo.webp" alt="Calça Cargo">
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Calça Cargo</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 289,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="tenizao.avif" alt="Tênis Vision">
+          <span class="product-tag new">Novo</span>
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Tênis Vision</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 459,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="casaco.avif" alt="Casaco Urban">
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Casaco Urban</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 399,00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories-section">
+    <div class="section-header reveal">
+      <p class="section-label">Navegue por</p>
+      <h2 class="section-title">Categorias</h2>
+    </div>
+
+    <div class="categories-grid">
+      <a href="masculino.html" class="category-card reveal">
+        <img src="fotografia_oculos.avif" alt="Masculino">
+        <div class="category-overlay">
+          <h3 class="category-name">Masculino</h3>
+          <span class="category-count">42 Produtos</span>
+        </div>
+      </a>
+
+      <a href="feminino.html" class="category-card reveal">
+        <img src="foto_feminina.avif" alt="Feminino">
+        <div class="category-overlay">
+          <h3 class="category-name">Feminino</h3>
+          <span class="category-count">38 Produtos</span>
+        </div>
+      </a>
+
+      <a href="colecoes.html" class="category-card reveal">
+        <img src="relogio.avif" alt="Acessórios">
+        <div class="category-overlay">
+          <h3 class="category-name">Acessórios</h3>
+          <span class="category-count">24 Produtos</span>
+        </div>
+      </a>
+
+      <a href="colecoes.html" class="category-card reveal">
+        <img src="nikezao.avif" alt="Sneakers">
+        <div class="category-overlay">
+          <h3 class="category-name">Sneakers</h3>
+          <span class="category-count">19 Produtos</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Featured Collection -->
+  <section class="featured-section">
+    <div class="featured-inner">
+      <div class="featured-images reveal">
+        <img src="madame_de_calça.avif" alt="Coleção 2026">
+        <img src="roupaamarela.avif" alt="Look 1">
+        <img src="oclinhos.avif" alt="Look 2">
+      </div>
+
+      <div class="featured-content reveal">
+        <p class="section-label">Edição Limitada</p>
+        <h2 class="section-title">Nova Coleção 2026</h2>
+        <p class="section-desc">Inspirada nas ruas de Tóquio, Nova York e São Paulo. Cada peça conta uma história de resistência, criatividade e autenticidade. Materiais sustentáveis e design inovador para quem faz a própria regra.</p>
+        <a href="colecoes.html" class="btn btn-primary">Ver Coleção Completa <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews-section">
+    <div class="section-header reveal">
+      <p class="section-label">Depoimentos</p>
+      <h2 class="section-title">O que dizem nossos clientes</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"A qualidade do moletom oversized é absurda. Tecido pesado, costura perfeita e o caimento é exatamente o que eu procurava. Já virei cliente fiel."</p>
+        <div class="review-author">
+          <img src="homi.avif" alt="Cliente">
+          <div class="review-author-info">
+            <h4>Lucas Mendes</h4>
+            <span>São Paulo, SP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Entrega super rápida e embalagem premium. A jaqueta urban é a peça mais versátil do meu guarda-roupa. Uso tanto de dia quanto à noite."</p>
+        <div class="review-author">
+          <img src="icon.avif" alt="Cliente">
+          <div class="review-author-info">
+            <h4>Ana Carolina</h4>
+            <span>Rio de Janeiro, RJ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"A Urban Vision entende o que é moda urbana de verdade. Nada básico, nada óbvio. Cada peça tem personalidade. Recomendo demais!"</p>
+        <div class="review-author">
+          <img src="homi2.avif" alt="Cliente">
+          <div class="review-author-info">
+            <h4>Bruno Oliveira</h4>
+            <span>Curitiba, PR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">URBAN <span>VISION</span></a>
+        <p>Moda urbana premium para quem não tem medo de ser único. Qualidade, estilo e atitude em cada peça.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Links Rápidos</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="masculino.html">Masculino</a></li>
+          <li><a href="feminino.html">Feminino</a></li>
+          <li><a href="colecoes.html">Coleções</a></li>
+          <li><a href="promocoes.html">Promoções</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Informações</h4>
+        <ul class="footer-links">
+          <li><a href="#">Sobre Nós</a></li>
+          <li><a href="#">Política de Envio</a></li>
+          <li><a href="#">Trocas e Devoluções</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Newsletter</h4>
+        <p style="font-size: 0.9rem; color: #888; margin-bottom: 15px;">Receba novidades e ofertas exclusivas.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Seu e-mail" required>
+          <button type="submit">OK</button>
+        </form>
+        <div class="footer-contact" style="margin-top: 25px;">
+          <p><i class="fas fa-envelope"></i> davieliascamposmendes@gmail.com</p>
+          <p><i class="fas fa-phone"></i> (48) 99958-5174</p>
+          <p><i class="fas fa-map-marker-alt"></i> Brasília, DF</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p> Urban Vision. Todos os direitos reservados.</p>
+      <p>Desenvolvido pelo Davi Elias, com 💛 para a moda urbana</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

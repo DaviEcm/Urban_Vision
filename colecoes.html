@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coleções | Urban Vision</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader">
+    <div class="loader-text">URBAN VISION</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">URBAN <span>VISION</span></a>
+
+      <nav class="nav-desktop">
+        <a href="index.html" class="">Home</a>
+<a href="masculino.html" class="">Masculino</a>
+<a href="feminino.html" class="">Feminino</a>
+<a href="colecoes.html" class="active">Coleções</a>
+<a href="promocoes.html" class="">Promoções</a>
+<a href="contato.html" class="">Contato</a>
+
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Buscar produtos...">
+          <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <button class="icon-btn cart-btn" aria-label="Carrinho">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="icon-btn" aria-label="Conta">
+          <i class="fas fa-user"></i>
+        </button>
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <nav class="nav-mobile">
+    <a href="index.html" class="">Home</a>
+<a href="masculino.html" class="">Masculino</a>
+<a href="feminino.html" class="">Feminino</a>
+<a href="colecoes.html" class="active">Coleções</a>
+<a href="promocoes.html" class="">Promoções</a>
+<a href="contato.html" class="">Contato</a>
+
+  </nav>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button class="cart-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items">
+      <div class="cart-empty">
+        <span>🛍️</span>
+        <p>Seu carrinho está vazio</p>
+        <p style="font-size: 0.85rem; margin-top: 10px;">Adicione produtos para começar</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">R$ 0,00</span>
+      </div>
+      <button class="btn-checkout">Finalizar Compra</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="page-banner-bg">
+      <img src="guardaroupa.avif" alt="Coleções">
+    </div>
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-content">
+      <h1>Coleções</h1>
+      <p>Edições exclusivas</p>
+    </div>
+  </section>
+
+  <!-- Featured Collection Detail -->
+  <section class="products-section">
+    <div class="section-header reveal">
+      <p class="section-label">Edição Limitada</p>
+      <h2 class="section-title">Coleção 2026 — Metrópole</h2>
+      <p class="section-desc">Inspirada na energia das grandes cidades, a coleção Metrópole traz peças com cortes arquitetônicos, paleta sóbria e detalhes em bege premium.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="homi3.avif" alt="Trench Metrópole">
+          <span class="product-tag new">Edição Limitada</span>
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Trench Metrópole</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 799,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="ropa.avif" alt="Hoodie Metrópole">
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Hoodie Metrópole</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 389,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="cargo-metro.webp" alt="Cargo Metrópole">
+          <span class="product-tag">Premium</span>
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Cargo Metrópole</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 329,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-image">
+          <img src="tenis-tennis-nike-air.jpg" alt="Sneakers Metrópole">
+          <span class="product-tag new">Edição Limitada</span>
+          <div class="product-actions">
+            <button class="btn-add-cart"><span>+</span> Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Sneakers Metrópole</h3>
+          <div class="product-price">
+            <span class="price-current">R$ 599,00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Past Collections -->
+  <section class="categories-section" style="padding-bottom: 100px;">
+    <div class="section-header reveal">
+      <p class="section-label">Arquivo</p>
+      <h2 class="section-title">Coleções Anteriores</h2>
+    </div>
+
+    <div class="categories-grid">
+      <div class="category-card reveal">
+        <img src="roupa_fotão.avif" alt="Coleção 2025">
+        <div class="category-overlay">
+          <h3 class="category-name">Coleção 2025</h3>
+          <span class="category-count">Underground</span>
+        </div>
+      </div>
+
+      <div class="category-card reveal">
+        <img src="bolsa.avif" alt="Coleção 2024">
+        <div class="category-overlay">
+          <h3 class="category-name">Coleção 2024</h3>
+          <span class="category-count">Raw Street</span>
+        </div>
+      </div>
+
+      <div class="category-card reveal">
+        <img src="jaquetão.jpg" alt="Coleção 2023">
+        <div class="category-overlay">
+          <h3 class="category-name">Coleção 2023</h3>
+          <span class="category-count">Essentials</span>
+        </div>
+      </div>
+
+      <div class="category-card reveal">
+        <img src="camizeta.avif" alt="Collabs">
+        <div class="category-overlay">
+          <h3 class="category-name">Colaborações</h3>
+          <span class="category-count">Artist Series</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">URBAN <span>VISION</span></a>
+        <p>Moda urbana premium para quem não tem medo de ser único. Qualidade, estilo e atitude em cada peça.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Links Rápidos</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="masculino.html">Masculino</a></li>
+          <li><a href="feminino.html">Feminino</a></li>
+          <li><a href="colecoes.html">Coleções</a></li>
+          <li><a href="promocoes.html">Promoções</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Informações</h4>
+        <ul class="footer-links">
+          <li><a href="#">Sobre Nós</a></li>
+          <li><a href="#">Política de Envio</a></li>
+          <li><a href="#">Trocas e Devoluções</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Newsletter</h4>
+        <p style="font-size: 0.9rem; color: #888; margin-bottom: 15px;">Receba novidades e ofertas exclusivas.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Seu e-mail" required>
+          <button type="submit">OK</button>
+        </form>
+        <div class="footer-contact" style="margin-top: 25px;">
+          <p><i class="fas fa-envelope"></i> davieliascamposmendes@gmail.com</p>
+          <p><i class="fas fa-phone"></i> (48) 99958-5174</p>
+          <p><i class="fas fa-map-marker-alt"></i> Brasília, DF</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p> Urban Vision. Todos os direitos reservados.</p>
+      <p>Desenvolvido pelo Davi Elias, com 💛 para a moda urbana</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
